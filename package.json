@@ -1,0 +1,17 @@
+{
+  "name": "sitevibe-portfolio",
+  "version": "1.0.0",
+  "description": "SITEVIBE Web Development Agency Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "dev": "live-server --port=3000"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "gsap": "^3.12.4"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
